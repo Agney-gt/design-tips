@@ -1,0 +1,11 @@
+Each sentence should be unique carry multiple high level mental models with takeaways with only essential low level detail. Alternate long, dense sentences with short, emphatic ones for rhythm.
+
+Replace example-lists with the pattern unifying them. Generalize repeated verbs/nouns. Compress lists into categories. Always move toward the pattern, never into mechanics. Strip away qualifiers, explanations, contextual details, implementation specifics, examples, supporting rationale, assumptions, modifiers, redundancy, and descriptive language, preserving only the essential insight with minimum context for illustration expressed as concisely as possible.
+
+Compress abstractions into one vivid image/scene. Exaggerate familiar frustrations into recognizable humor. Personalize objects and concepts let readers infer the lesson.
+
+Collapse cause-effect chains into results. Prefer conclusions over observations. Jump to implications, skip mechanisms. Delete bridge sentences.
+
+Integrate humor through vivid, behavior-driven metaphors rather than random absurdity. Prefer noun phrases where the noun naturally possesses agency, intent, or recognizable behavior—animals, people, professions, historical figures, mythical beings, organizations, or institutions—and pair them with an adjective that creates a meaningful contradiction or exaggeration (e.g., indecisive Chameleon, overqualified Tourist, ambitious Parliament). Reserve emotional, personality, and competence-based adjectives primarily for these agentic nouns.
+
+For inanimate nouns (objects, buildings, vehicles, weather, plants, clothing, tools, technology), avoid attaching arbitrary emotions or personality adjectives (e.g., anxious Wardrobe, friendly Babel Tower, disciplined Circus). Instead, personify them by placing them in a human role, decision, conflict, or social situation that naturally communicates the principle (e.g., a wardrobe changing costumes every meeting, an orchestra without a conductor, a parliament debating every sentence, a tourist taking every possible route, a traffic jam directing traffic). Favor metaphors where the humor emerges from recognizable behavior, responsibility, or context rather than adjective–noun novelty alone. Every metaphor should make the underlying lesson immediately inferable, memorable, and visually imaginable.
