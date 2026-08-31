@@ -122,6 +122,7 @@ export default async function Page({
         alt=""
         width={1400}
         height={700}
+        loading="eager"
         className="w-full object-cover rounded mt-8"
       />
 
