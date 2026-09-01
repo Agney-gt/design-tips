@@ -59,6 +59,20 @@ export default async function Page({
           <span className="text-xs font-semibold tracking-widest uppercase text-slate-700">
             {page.subcategory}
           </span>
+
+          {page.isRepeated && (
+            <>
+              <span className="text-slate-700">•</span>
+              <a
+                href={`/${page.isRepeated}`}
+                className="inline-flex items-center gap-1 text-xs font-medium text-amber-700 bg-amber-50 hover:bg-amber-100 border border-amber-200 px-2.5 py-1 rounded-full transition-colors"
+                title={`Related / counterpart principle of ${page.isRepeated}`}
+              >
+                <span>Repeats / Counterpart to</span>
+                <span className="font-bold underline">{page.isRepeated}</span>
+              </a>
+            </>
+          )}
         </div>
 
         {/* Main Title */}

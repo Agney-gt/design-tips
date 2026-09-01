@@ -26,35 +26,49 @@ export function getPages() {
     defval: "",
   });
 
-  return rows.map((row) => ({
-    id: row["ID"],
+  return rows.map((row) => {
+    const repeatedId = row["Is Repeated"] || row["is repeated"] || "";
 
-    category: row["Category"],
+    const id = row["ID"];
+    const ownImageName = `${id}.png`;
+    const repeatedImageName = repeatedId ? `${repeatedId}.png` : ownImageName;
+    const publicDir = path.join(process.cwd(), "public");
+    const imageToUse = fs.existsSync(path.join(publicDir, ownImageName))
+      ? `/${ownImageName}`
+      : `/${repeatedImageName}`;
 
-    subcategory: row["Subcategory"],
+    return {
+      id: row["ID"],
 
-    problem: row["Problem"],
+      category: row["Category"],
 
-    principles: split(row["Principles"]),
+      subcategory: row["Subcategory"],
 
-    badDesign: row["Bad Design"],
+      problem: row["Problem"],
 
-    goodDesign: row["Good Design"],
+      principles: split(row["Principles"]),
 
-    explanation: row["Explanation"],
+      badDesign: row["Bad Design"],
 
-    why: split(row["Why"]),
+      goodDesign: row["Good Design"],
 
-    mistakes: split(row["Common Mistakes"]),
+      explanation: row["Explanation"],
 
-    checklist: split(row["Checklist"]),
+      why: split(row["Why"]),
 
-    tailwind: row["Tailwind"],
+      mistakes: split(row["Common Mistakes"]),
 
-    image: `/${row["ID"]}.png`,
+      checklist: split(row["Checklist"]),
 
-    rule: row["Rule"],
+      tailwind: row["Tailwind"],
 
-    ruleDesc: row["RuleDesc"],
-  }));
+      image: imageToUse,
+
+      rule: row["Rule"],
+
+      ruleDesc: row["RuleDesc"],
+
+      isRepeated: repeatedId,
+    };
+  });
 }
